@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact & Reservations | Yù Xuān 御軒</title>
+
+<meta name="description" content="Reserve a table at Yù Xuān, get directions, or reach our host directly.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Serif:wght@400;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+
+  <div class="nav-inner">
+
+
+<a class="brand" href="index.html">
+
+  <span class="seal" aria-hidden="true">
+
+    <svg viewBox="0 0 100 100" role="img" aria-hidden="true">
+
+      <circle
+        cx="50"
+        cy="50"
+        r="46"
+        fill="none"
+        stroke="var(--color-gold)"
+        stroke-width="2.5"/>
+
+      <circle
+        cx="50"
+        cy="50"
+        r="38"
+        fill="none"
+        stroke="var(--color-gold)"
+        stroke-width="1"/>
+
+      <text
+        x="50"
+        y="44"
+        text-anchor="middle"
+        font-family="var(--font-display)"
+        font-size="24"
+        fill="var(--color-gold)">御</text>
+
+      <text
+        x="50"
+        y="72"
+        text-anchor="middle"
+        font-family="var(--font-display)"
+        font-size="24"
+        fill="var(--color-gold)">軒</text>
+
+    </svg>
+
+  </span>
+
+
+  <span>
+
+    Yù Xuān
+
+    <span class="brand-en">
+      Fine Chinese Dining
+    </span>
+
+  </span>
+
+</a>
+
+
+<button
+  class="nav-toggle"
+  type="button"
+  aria-expanded="false"
+  aria-controls="primary-nav"
+  aria-label="Toggle navigation menu">
+
+  <svg
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    aria-hidden="true">
+
+    <path d="M3 6h18M3 12h18M3 18h18"/>
+
+  </svg>
+
+</button>
+
+
+<nav
+  class="nav-links"
+  id="primary-nav"
+  aria-label="Primary">
+
+  <a href="index.html">Home</a>
+
+  <a href="menu.html">Menu</a>
+
+  <a href="about.html">About</a>
+
+  <a
+    href="contact.html"
+    aria-current="page">Contact</a>
+
+</nav>
+
+
+  </div>
+
+</header>
+
+<main id="main">
+
+  <section class="page-banner">
+
+
+<div class="page-banner-media">
+
+  <img
+    src="images/bgreserve.jpg"
+    alt="Table set for two at Yù Xuān"
+    width="1600"
+    height="700">
+
+</div>
+
+
+<div class="container">
+
+  <span class="eyebrow">
+    Reservations
+  </span>
+
+  <h1>
+    Reserve Your Table
+  </h1>
+
+</div>
+
+
+  </section>
+
+  <section class="section">
+
+
+<div class="container">
+
+
+  <div
+    class="two-col"
+    style="align-items:start;">
+
+
+    <!-- RESERVATION FORM -->
+
+
+    <div class="reveal">
+
+
+      <p class="eyebrow">
+        Book a Table
+      </p>
+
+
+      <h2>
+        Request a Reservation
+      </h2>
+
+
+      <form
+        data-reservation-form
+        novalidate>
+
+
+        <div class="form-grid">
+
+
+          <div class="field">
+
+
+            <label for="name">
+              Full Name
+            </label>
+
+
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              autocomplete="name">
+
+
+          </div>
+
+
+          <div class="field">
+
+
+            <label for="phone">
+              Phone Number
+            </label>
+
+
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              required
+              autocomplete="tel">
+
+
+          </div>
+
+
+          <div class="field">
+
+
+            <label for="email">
+              Email Address
+            </label>
+
+
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              autocomplete="email">
+
+
+          </div>
+
+
+          <div class="field">
+
+
+            <label for="guests">
+              Party Size
+            </label>
+
+
+            <select
+              id="guests"
+              name="guests"
+              required>
+
+
+              <option value="">
+                Select
+              </option>
+
+              <option value="1">
+                1 Guest
+              </option>
+
+              <option value="2">
+                2 Guests
+              </option>
+
+              <option value="3">
+                3 Guests
+              </option>
+
+              <option value="4">
+                4 Guests
+              </option>
+
+              <option value="5">
+                5 Guests
+              </option>
+
+              <option value="6+">
+                6+ Guests
+              </option>
+
+
+            </select>
+
+
+          </div>
+
+
+          <div class="field">
+
+
+            <label for="date">
+              Date
+            </label>
+
+
+            <input
+              type="date"
+              id="date"
+              name="date"
+              required>
+
+
+          </div>
+
+
+          <div class="field">
+
+
+            <label for="time">
+              Time
+            </label>
+
+
+            <input
+              type="time"
+              id="time"
+              name="time"
+              required>
+
+
+          </div>
+
+
+          <div class="field full">
+
+
+            <label for="message">
+              Special Requests
+            </label>
+
+
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Allergies, celebrations, seating preferences..."></textarea>
+
+
+          </div>
+
+
+        </div>
+
+
+        <div style="margin-top: var(--space-md);">
+
+
+          <button
+            class="btn btn-solid"
+            type="submit">
+
+
+            <span>
+              Request Reservation
+            </span>
+
+
+          </button>
+
+
+        </div>
+
+
+        <p class="form-note">
+
+          For parties of 8 or more, please call us directly so we can arrange the private room.
+
+        </p>
+
+
+        <p
+          class="form-status"
+          role="status"
+          data-form-status>
+
+        </p>
+
+
+      </form>
+
+
+    </div>
+
+
+    <!-- RESTAURANT INFORMATION -->
+
+
+    <div class="reveal">
+
+
+      <p class="eyebrow">
+        Find Us
+      </p>
+
+
+      <h2>
+        Visit the House
+      </h2>
+
+
+      <div class="info-list">
+
+
+        <div class="item">
+
+
+          <h3>
+            Address
+          </h3>
+
+
+          <p>
+
+            65th Street, between 118th &amp; 119th Street<br>
+
+            Mandalay, Myanmar
+
+          </p>
+
+
+        </div>
+
+
+        <div class="item">
+
+
+          <h3>
+            Hours
+          </h3>
+
+
+          <p>
+
+            Tuesday &ndash; Friday: 5:00pm &ndash; 11:00pm<br>
+
+            Saturday &ndash; Sunday: 12:00pm &ndash; 11:00pm<br>
+
+            Monday: Closed
+
+          </p>
+
+
+        </div>
+
+
+        <div class="item">
+
+
+          <h3>
+            Contact
+          </h3>
+
+
+          <p>
+
+            09794245693<br>
+
+            host@yuxuanmandalay.com
+
+          </p>
+
+
+        </div>
+
+
+      </div>
+
+
+      <!-- EXACT RESTAURANT LOCATION -->
+
+
+      <div class="map-frame">
+
+
+        <iframe
+          src="https://www.google.com/maps?q=21.915132,96.105017&output=embed"
+          title="Map showing the exact location of Yù Xuān in Mandalay, Myanmar"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+
+        </iframe>
+
+
+      </div>
+
+
+    </div>
+
+
+  </div>
+
+
+</div>
+
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+
+  <div class="container">
+
+
+<div class="footer-grid">
+
+
+  <div class="footer-brand">
+
+
+    <a
+      class="brand"
+      href="index.html"
+      style="margin-bottom: var(--space-sm); display:flex;">
+
+
+      <span
+        class="seal"
+        aria-hidden="true"
+        style="width:36px;height:36px;">
+
+
+        <svg
+          viewBox="0 0 100 100"
+          role="img"
+          aria-hidden="true">
+
+
+          <circle
+            cx="50"
+            cy="50"
+            r="46"
+            fill="none"
+            stroke="var(--color-gold)"
+            stroke-width="2.5"/>
+
+
+          <text
+            x="50"
+            y="44"
+            text-anchor="middle"
+            font-family="var(--font-display)"
+            font-size="24"
+            fill="var(--color-gold)">御</text>
+
+
+          <text
+            x="50"
+            y="72"
+            text-anchor="middle"
+            font-family="var(--font-display)"
+            font-size="24"
+            fill="var(--color-gold)">軒</text>
+
+
+        </svg>
+
+
+      </span>
+
+
+      <span>
+        Yù Xuān
+      </span>
+
+
+    </a>
+
+
+    <p>
+
+      Refined Cantonese and Sichuan cuisine in a dining room built for quiet occasions.
+
+    </p>
+
+
+  </div>
+
+
+  <div>
+
+
+    <h4>
+      Explore
+    </h4>
+
+
+    <ul>
+
+      <li>
+        <a href="index.html">
+          Home
+        </a>
+      </li>
+
+      <li>
+        <a href="menu.html">
+          Menu
+        </a>
+      </li>
+
+      <li>
+        <a href="about.html">
+          About
+        </a>
+      </li>
+
+      <li>
+        <a href="contact.html">
+          Contact
+        </a>
+      </li>
+
+    </ul>
+
+
+  </div>
+
+
+  <div>
+
+
+    <h4>
+      Hours
+    </h4>
+
+
+    <ul>
+
+      <li>
+        Tue &ndash; Fri: 5pm &ndash; 11pm
+      </li>
+
+      <li>
+        Sat &ndash; Sun: 12pm &ndash; 11pm
+      </li>
+
+      <li>
+        Monday: Closed
+      </li>
+
+    </ul>
+
+
+  </div>
+
+
+  <div>
+
+
+    <h4>
+      Visit
+    </h4>
+
+
+    <ul>
+
+      <li>65th Street, 118x119</li>
+          <li>Mandalay</li>
+          <li>09794245693</li>
+    </ul>
+
+
+  </div>
+
+
+</div>
+
+
+<div class="footer-bottom">
+
+
+  <span>
+
+    &copy; <span data-year>2026</span> Yù Xuān.
+
+    All rights reserved.
+
+  </span>
+
+
+  <span>
+
+    Designed for SFU UI/UX project.
+
+  </span>
+
+
+</div>
+
+
+  </div>
+
+</footer>
+
+<script src="js/contact.js"></script>
+
+<script src="js/main.js"></script>
+
+</body>
+
+</html>
