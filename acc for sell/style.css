@@ -1,0 +1,403 @@
+/* ===========================
+   MLBB Account Showcase - CSS
+   =========================== */
+
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    background-color: #0d0f14;
+    background-image:
+      radial-gradient(circle at 20% 20%, rgba(120, 40, 200, 0.15), transparent 40%),
+      radial-gradient(circle at 80% 0%, rgba(0, 200, 255, 0.12), transparent 40%),
+      linear-gradient(180deg, #0d0f14 0%, #10131a 100%);
+    background-attachment: fixed;
+    color: #e6e6e6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.5;
+  }
+  
+  /* ---------- Header ---------- */
+  .site-header {
+    text-align: center;
+    padding: 50px 20px 30px;
+    border-bottom: 1px solid #23283a;
+    background: linear-gradient(180deg, rgba(255,255,255,0.03), transparent);
+  }
+  
+  .site-header h1 {
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+    color: #ffffff;
+    text-shadow: 0 0 12px rgba(0, 200, 255, 0.5);
+  }
+  
+  .site-header p {
+    margin-top: 10px;
+    color: #9aa0b4;
+    font-size: 1rem;
+  }
+  
+  /* ---------- Showcase Wrapper ---------- */
+  .showcase-wrapper {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+  
+  /* ---------- Account Card ---------- */
+  .account-card {
+    background: linear-gradient(145deg, #161a24, #12151d);
+    border: 1px solid #262b3a;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.4);
+  }
+  
+  .card-body {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+  
+  /* ---------- Left Side: 2 Landscape Images ---------- */
+  .card-left {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    flex: 1 1 340px;
+    max-width: 420px;
+    min-width: 280px;
+  }
+  
+  .large-img-box {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #262b3a;
+    background-color: #1a1e29;
+    aspect-ratio: 16 / 9;
+  }
+  
+  .large-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  
+  /* ---------- Right Side: Click-to-Switch Gallery ---------- */
+  .card-right {
+    flex: 2 1 480px;
+    min-width: 320px;
+  }
+  
+  .gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  /* Hide the radio inputs completely */
+  .gallery-radio {
+    display: none;
+  }
+  
+  /* Main display: all slides stacked in the same spot, only the active one shown */
+  .main-display {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    min-height: 380px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #262b3a;
+    background-color: #1a1e29;
+  }
+  
+  .slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+    cursor: default;
+  }
+  
+  .slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  
+  /* Show the slide whose matching radio is checked */
+  #g1:checked ~ .main-display #slide1,
+  #g2:checked ~ .main-display #slide2,
+  #g3:checked ~ .main-display #slide3,
+  #g4:checked ~ .main-display #slide4,
+  #g5:checked ~ .main-display #slide5,
+  #g6:checked ~ .main-display #slide6,
+  #g7:checked ~ .main-display #slide7,
+  #g8:checked ~ .main-display #slide8,
+  #g9:checked ~ .main-display #slide9,
+  #g10:checked ~ .main-display #slide10,
+  #g11:checked ~ .main-display #slide11,
+  #g12:checked ~ .main-display #slide12,
+  #g13:checked ~ .main-display #slide13,
+  #g14:checked ~ .main-display #slide14,
+  #g15:checked ~ .main-display #slide15,
+  #g16:checked ~ .main-display #slide16,
+  #g17:checked ~ .main-display #slide17,
+  #g18:checked ~ .main-display #slide18,
+  #g19:checked ~ .main-display #slide19,
+  #g20:checked ~ .main-display #slide20,
+  #g21:checked ~ .main-display #slide21,
+  #g22:checked ~ .main-display #slide22,
+  #g23:checked ~ .main-display #slide23,
+  #g24:checked ~ .main-display #slide24,
+  #g25:checked ~ .main-display #slide25,
+  #g26:checked ~ .main-display #slide26,
+  #g27:checked ~ .main-display #slide27,
+  #g28:checked ~ .main-display #slide28,
+  #g29:checked ~ .main-display #slide29,
+  #g30:checked ~ .main-display #slide30,
+  #g31:checked ~ .main-display #slide31,
+  #g32:checked ~ .main-display #slide32,
+  #g33:checked ~ .main-display #slide33,
+  #g34:checked ~ .main-display #slide34,
+  #g35:checked ~ .main-display #slide35,
+  #g36:checked ~ .main-display #slide36,
+  #g37:checked ~ .main-display #slide37,
+  #g38:checked ~ .main-display #slide38,
+  #g39:checked ~ .main-display #slide39,
+  #g40:checked ~ .main-display #slide40,
+  #g41:checked ~ .main-display #slide41 {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  /* Thumbnails row (scrollable strip since there are many images) */
+  .thumbs {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+    max-height: 260px;
+    overflow-y: auto;
+    padding-right: 4px;
+  }
+  
+  /* Slim custom scrollbar for the thumbnail strip */
+  .thumbs::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  .thumbs::-webkit-scrollbar-track {
+    background: #12151d;
+    border-radius: 6px;
+  }
+  
+  .thumbs::-webkit-scrollbar-thumb {
+    background: #2a2f42;
+    border-radius: 6px;
+  }
+  
+  .thumb {
+    display: block;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid #262b3a;
+    cursor: pointer;
+    aspect-ratio: 1 / 1;
+    min-height: 80px;
+    background-color: #1a1e29;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+  }
+  
+  .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  
+  .thumb:hover {
+    transform: translateY(-2px);
+    border-color: #00d4ff;
+  }
+  
+  /* Highlight the active thumbnail */
+  #g1:checked ~ .thumbs label[for="g1"],
+  #g2:checked ~ .thumbs label[for="g2"],
+  #g3:checked ~ .thumbs label[for="g3"],
+  #g4:checked ~ .thumbs label[for="g4"],
+  #g5:checked ~ .thumbs label[for="g5"],
+  #g6:checked ~ .thumbs label[for="g6"],
+  #g7:checked ~ .thumbs label[for="g7"],
+  #g8:checked ~ .thumbs label[for="g8"],
+  #g9:checked ~ .thumbs label[for="g9"],
+  #g10:checked ~ .thumbs label[for="g10"],
+  #g11:checked ~ .thumbs label[for="g11"],
+  #g12:checked ~ .thumbs label[for="g12"],
+  #g13:checked ~ .thumbs label[for="g13"],
+  #g14:checked ~ .thumbs label[for="g14"],
+  #g15:checked ~ .thumbs label[for="g15"],
+  #g16:checked ~ .thumbs label[for="g16"],
+  #g17:checked ~ .thumbs label[for="g17"],
+  #g18:checked ~ .thumbs label[for="g18"],
+  #g19:checked ~ .thumbs label[for="g19"],
+  #g20:checked ~ .thumbs label[for="g20"],
+  #g21:checked ~ .thumbs label[for="g21"],
+  #g22:checked ~ .thumbs label[for="g22"],
+  #g23:checked ~ .thumbs label[for="g23"],
+  #g24:checked ~ .thumbs label[for="g24"],
+  #g25:checked ~ .thumbs label[for="g25"],
+  #g26:checked ~ .thumbs label[for="g26"],
+  #g27:checked ~ .thumbs label[for="g27"],
+  #g28:checked ~ .thumbs label[for="g28"],
+  #g29:checked ~ .thumbs label[for="g29"],
+  #g30:checked ~ .thumbs label[for="g30"],
+  #g31:checked ~ .thumbs label[for="g31"],
+  #g32:checked ~ .thumbs label[for="g32"],
+  #g33:checked ~ .thumbs label[for="g33"],
+  #g34:checked ~ .thumbs label[for="g34"],
+  #g35:checked ~ .thumbs label[for="g35"],
+  #g36:checked ~ .thumbs label[for="g36"],
+  #g37:checked ~ .thumbs label[for="g37"],
+  #g38:checked ~ .thumbs label[for="g38"],
+  #g39:checked ~ .thumbs label[for="g39"],
+  #g40:checked ~ .thumbs label[for="g40"],
+  #g41:checked ~ .thumbs label[for="g41"] {
+    border-color: #00d4ff;
+    box-shadow: 0 0 8px rgba(0, 212, 255, 0.6);
+  }
+  
+  /* ---------- Account Info Text ---------- */
+  .account-info {
+    margin-top: 25px;
+    background-color: #12151d;
+    border: 1px solid #232838;
+    border-radius: 10px;
+    padding: 20px;
+  }
+  
+  .account-info h2 {
+    color: #00d4ff;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+  }
+  
+  .account-info p {
+    margin-bottom: 6px;
+    color: #c7cbdb;
+    font-size: 0.95rem;
+  }
+  
+  .account-info strong {
+    color: #ffffff;
+  }
+  
+  .account-info .desc {
+    margin-top: 10px;
+    color: #9aa0b4;
+    font-size: 0.9rem;
+  }
+  
+  /* ---------- About / Contact Section ---------- */
+  .about-section {
+    max-width: 800px;
+    margin: 20px auto 40px;
+    padding: 35px 25px;
+    background: linear-gradient(145deg, #161a24, #12151d);
+    border: 1px solid #262b3a;
+    border-radius: 14px;
+    text-align: center;
+  }
+  
+  .about-section h2 {
+    color: #00d4ff;
+    margin-bottom: 12px;
+  }
+  
+  .about-section h3 {
+    margin-top: 25px;
+    margin-bottom: 15px;
+    color: #ffffff;
+  }
+  
+  .about-section p {
+    color: #c7cbdb;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  /* ---------- Social Links ---------- */
+  .social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  
+  .social-links a {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 8px;
+    background-color: #1a1e29;
+    border: 1px solid #2a2f42;
+    color: #00d4ff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+  
+  .social-links a:hover {
+    background-color: #00d4ff;
+    color: #0d0f14;
+  }
+  
+  /* ---------- Footer ---------- */
+  .site-footer {
+    text-align: center;
+    padding: 20px;
+    color: #6a6f82;
+    font-size: 0.85rem;
+    border-top: 1px solid #23283a;
+  }
+  
+  /* ---------- Responsive: Mobile ---------- */
+  @media (max-width: 600px) {
+    .site-header h1 {
+      font-size: 1.6rem;
+    }
+  
+    .card-body {
+      flex-direction: column;
+    }
+  
+    .card-left,
+    .card-right {
+      min-width: 100%;
+      max-width: 100%;
+    }
+  
+    .main-display {
+      min-height: 220px;
+    }
+  
+    .thumbs {
+      grid-template-columns: repeat(4, 1fr);
+      max-height: 220px;
+    }
+  
+    .account-card {
+      padding: 16px;
+    }
+  }
